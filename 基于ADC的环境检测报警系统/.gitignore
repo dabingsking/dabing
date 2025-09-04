@@ -1,0 +1,138 @@
+# Keil MDK-ARM 编译输出文件
+*.o
+*.d
+*.crf
+*.htm
+*.map
+*.dep
+*.uvguix.*
+*.uvoptx
+*.bak
+*.orig
+*.tmp
+*.axf
+*.bin
+*.elf
+*.hex
+*.lst
+*.lnp
+*.build_log.htm
+*.scvd
+
+# Keil 项目文件夹
+Listings/
+Objects/
+RTE/
+DebugConfig/
+
+# IAR EWARM 编译输出文件
+*.pbi
+*.pbd
+*.pbi.cout
+*.pbd.cout
+*.out
+*.sim
+*.wsdt
+*.dep
+*.eww
+*.ewd
+*.ewt
+*.dni
+*.wspos
+*.dbgdt
+*.cspy.*
+
+# IAR 项目文件夹
+Debug/
+Release/
+settings/
+
+# STM32CubeIDE / Eclipse 文件
+.metadata/
+.settings/
+.project
+.cproject
+.launches/
+Debug/
+Release/
+
+# Visual Studio Code 文件
+.vscode/
+*.code-workspace
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows 系统文件
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*~
+
+# 备份文件
+*.bak
+*.backup
+*.old
+
+# 压缩文件
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# 文档临时文件
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+
+# 自定义排除文件
+# 如果有特定的测试文件或临时文件，可以在这里添加
+
+# 保留重要的配置文件示例
+# !config_template.h
+# !readme.txt
+
+# Git 相关
+*.orig
+*.rej
+
+# 编辑器临时文件
+*.swp
+*.swo
+*~
+.#*
+#*#
+
+# Python 缓存文件（如果项目中有Python脚本）
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node.js 文件（如果项目中有Node.js工具）
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 日志文件
+*.log
+logs/
+
+# 临时目录
+temp/
+tmp/
+
+# 用户特定的IDE设置
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
