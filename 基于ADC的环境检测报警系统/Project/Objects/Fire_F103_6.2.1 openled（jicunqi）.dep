@@ -1,0 +1,11 @@
+Dependencies for Project 'Fire_F103', Target '6.2.1 openled��jicunqi��': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (..\User\main.c)(0x6860024D)(-c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I E:\�������ɶ���STM32CUBE�̼���\STM32Cube_FW_F1_V1.8.6\Drivers\CMSIS\Core\Include-IE:\MDK\Packs\Keil\STM32F1xx_DFP\2.3.0\Device\Include-D__UVISION_VERSION="536" -DSTM32F10X_MD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (E:\MDK\Packs\Keil\STM32F1xx_DFP\2.3.0\Device\Include\stm32f10x.h)(0x5825386C)
+I (E:\【波特律动】STM32CUBE固件包\STM32Cube_FW_F1_V1.8.6\Drivers\CMSIS\Core\Include\core_cm3.h)(0x00000000)
+I (E:\MDK\Keil_v5\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (E:\【波特律动】STM32CUBE固件包\STM32Cube_FW_F1_V1.8.6\Drivers\CMSIS\Core\Include\cmsis_version.h)(0x00000000)
+I (E:\【波特律动】STM32CUBE固件包\STM32Cube_FW_F1_V1.8.6\Drivers\CMSIS\Core\Include\cmsis_compiler.h)(0x00000000)
+I (E:\【波特律动】STM32CUBE固件包\STM32Cube_FW_F1_V1.8.6\Drivers\CMSIS\Core\Include\cmsis_armcc.h)(0x00000000)
+I (E:\MDK\Packs\Keil\STM32F1xx_DFP\2.3.0\Device\Include\system_stm32f10x.h)(0x5825386C)
+F (..\startup_stm32f10x_md.s)(0x61605445)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-IE:\MDK\Packs\Keil\STM32F1xx_DFP\2.3.0\Device\Include--pd "__UVISION_VERSION SETA 536" --pd "STM32F10X_MD SETA 1"--list .\listings\startup_stm32f10x_md.lst --xref -o .\objects\startup_stm32f10x_md.o --depend .\objects\startup_stm32f10x_md.d)
